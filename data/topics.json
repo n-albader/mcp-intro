@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "python-decorators",
+    "title": "Python Decorators",
+    "summary": "Decorators are functions that modify or extend the behavior of other functions without changing their original code.",
+    "prerequisites": [
+      "Python Functions",
+      "Higher-Order Functions",
+      "Python Scope"
+    ],
+    "key_concepts": [
+      "First-Class Functions",
+      "Higher-Order Functions",
+      "Wrapper Functions",
+      "The @ Syntax"
+    ],
+    "common_mistakes": [
+      "Forgetting to return the wrapper function",
+      "Calling the decorated function instead of passing it",
+      "Not preserving the original function metadata"
+    ],
+    "practice_idea": "Create a decorator that logs the name of a function whenever it is called."
+  },
+  {
+    "id": "python-functions",
+    "title": "Python Functions",
+    "summary": "Functions are reusable blocks of code that perform specific tasks and help organize programs into smaller components.",
+    "prerequisites": [
+      "Python Variables",
+      "Basic Data Types",
+      "Conditional Statements"
+    ],
+    "key_concepts": [
+      "Function Definition",
+      "Parameters and Arguments",
+      "Return Values",
+      "Default Arguments",
+      "Lambda Functions"
+    ],
+    "common_mistakes": [
+      "Confusing print with return",
+      "Using incorrect argument names",
+      "Forgetting to return a value",
+      "Using mutable default arguments"
+    ],
+    "practice_idea": "Create a function that accepts a list of numbers and returns the largest number."
+  },
+  {
+    "id": "object-oriented-programming",
+    "title": "Object-Oriented Programming",
+    "summary": "Object-Oriented Programming is a programming approach that organizes code around classes and objects.",
+    "prerequisites": [
+      "Python Variables",
+      "Python Functions",
+      "Basic Python Syntax"
+    ],
+    "key_concepts": [
+      "Classes and Objects",
+      "Attributes and Methods",
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "common_mistakes": [
+      "Confusing classes with objects",
+      "Forgetting self in instance methods",
+      "Misusing inheritance",
+      "Accessing attributes incorrectly"
+    ],
+    "practice_idea": "Create a Student class with attributes for name and grade, and a method that displays student information."
+  },
+  {
+    "id": "rest-apis",
+    "title": "REST APIs",
+    "summary": "REST APIs allow applications to communicate over HTTP using resources, standard methods, and structured responses.",
+    "prerequisites": [
+      "HTTP Basics",
+      "JSON",
+      "Basic Programming Concepts"
+    ],
+    "key_concepts": [
+      "HTTP Methods",
+      "Endpoints",
+      "Request and Response",
+      "Status Codes",
+      "JSON Data"
+    ],
+    "common_mistakes": [
+      "Using incorrect HTTP methods",
+      "Ignoring HTTP status codes",
+      "Not validating request data",
+      "Returning inconsistent response formats"
+    ],
+    "practice_idea": "Build a simple REST API that allows users to create, retrieve, update, and delete student records."
+  },
+  {
+    "id": "sql-basics",
+    "title": "SQL Basics",
+    "summary": "SQL is a language used to communicate with relational databases and manage structured data.",
+    "prerequisites": [
+      "Basic Programming Concepts",
+      "Understanding of Data",
+      "Tables and Records"
+    ],
+    "key_concepts": [
+      "SELECT Statements",
+      "INSERT Statements",
+      "UPDATE Statements",
+      "DELETE Statements",
+      "WHERE Clauses",
+      "JOIN Operations"
+    ],
+    "common_mistakes": [
+      "Forgetting WHERE conditions in UPDATE or DELETE statements",
+      "Using incorrect column names",
+      "Confusing primary keys and foreign keys",
+      "Not handling NULL values correctly"
+    ],
+    "practice_idea": "Create a students table and write SQL queries to insert, retrieve, update, and delete student records."
+  }
+]
+
