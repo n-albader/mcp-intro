@@ -236,4 +236,76 @@ of a generated student-facing study guide.
 The agent does not import server functions directly.
 All topic information is retrieved through MCP.
 
+## Third-Party MCP Server Review
+
+### Selected Server
+
+**Everything MCP Server**
+
+Repository: https://github.com/modelcontextprotocol/servers/tree/main/src/everything
+
+The Everything MCP Server is an official MCP reference and testing server. It demonstrates different MCP capabilities, including tools, resources, prompts, and protocol features.
+
+### 1. Server Purpose
+
+The server is designed to help developers test MCP clients and understand how MCP features work. It is mainly an educational and testing implementation rather than a production service.
+
+### 2. Deployment Type
+
+The server runs locally by default using Node.js and STDIO transport.
+
+It also supports Streamable HTTP transport for clients that connect through an HTTP endpoint.
+
+### 3. Exposed Tools and Resources
+
+Examples of exposed tools:
+
+- `echo`: Returns the provided message.
+- `get-sum`: Calculates the sum of two numbers.
+- `get-env`: Returns environment variable information.
+- `get-tiny-image`: Returns a small image.
+- `gzip-file-as-resource`: Fetches and compresses data.
+
+Examples of exposed resources:
+
+- Dynamic text resources.
+- Dynamic blob resources.
+- Static documentation resources.
+- Resource collections.
+
+The server also provides example prompts such as `simple-prompt` and `args-prompt`.
+
+### 4. Required Permissions and Credentials
+
+- Requires Node.js 24 or later.
+- Basic operation does not require personal account credentials or API keys.
+- Runs with the permissions of the local process.
+- Some tools require network access.
+- The `get-env` tool can inspect environment variables. Credential-like values are masked by default.
+
+### 5. Security Risk
+
+The `get-env` tool may expose sensitive environment variable values if the `GET_ENV_INCLUDE_SECRETS` option is enabled.
+
+The URL-fetching functionality may also introduce network security risks if access is not properly restricted.
+
+### 6. Safety Measures
+
+Before using this server, I would:
+
+- Review the available tools and resources.
+- Avoid calling `get-env` during normal operation.
+- Never enable `GET_ENV_INCLUDE_SECRETS`.
+- Run the server with limited permissions.
+- Restrict network access to trusted destinations.
+- Review and pin the package version before installation.
+
+### 7. Documentation Reviewed
+
+- Official server README.
+- Server features documentation.
+- Server startup and transport documentation.
+
+This review was performed by inspecting the official documentation. The third-party server was not installed or executed as part of this review.
+
 
