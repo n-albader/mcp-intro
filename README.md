@@ -206,3 +206,34 @@ Result:
 
 All MCP client tests completed successfully using STDIO transport.
 
+
+## Simple MCP Agent
+
+The project includes a deterministic agent-like client that consumes
+the MCP server through FastMCP Client using STDIO transport.
+
+The agent:
+
+1. Receives a student question or programming topic.
+2. Calls `search_topics` through MCP.
+3. Calls `get_topic_details` through MCP.
+4. Generates a student-facing study guide using the returned data.
+5. Saves the response to `output/sample_agent_response.md`.
+
+### Run the Agent
+
+```bash
+python client/agent.py "I want to study Python decorators. What should I review first?"
+```
+
+The MCP server is started automatically by the client.
+
+### Sample Output
+
+See `output/sample_agent_response.md` for an example
+of a generated student-facing study guide.
+
+The agent does not import server functions directly.
+All topic information is retrieved through MCP.
+
+
