@@ -58,6 +58,22 @@ async def main():
         )
         print(invalid_result)
 
+        print("\n=== 6. Available MCP Prompts ===")
+
+        prompts = await client.list_prompts()
+
+        for prompt in prompts:
+            print(f"- {prompt.name}")
+
+        print("\n=== 7. Test Study Recommendation Prompt ===")
+
+        prompt_result = await client.get_prompt(
+            "study_recommendation",
+            {"topic_or_goal": "Python decorators"}
+        )
+
+        print(prompt_result)
+
 
 if __name__ == "__main__":
     asyncio.run(main())

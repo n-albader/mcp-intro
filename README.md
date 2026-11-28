@@ -203,6 +203,34 @@ The local dataset currently contains five topics:
 4. REST APIs (`rest-apis`)
 5. SQL Basics (`sql-basics`)
 
+## Available Prompts
+
+The MCP server exposes one reusable prompt:
+
+| Prompt | Input | Description |
+|---|---|---|
+| `study_recommendation` | `topic_or_goal` | Generates a structured study recommendation request for a student. |
+
+### Example
+
+```python
+prompt_result = await client.get_prompt(
+    "study_recommendation",
+    {"topic_or_goal": "Python decorators"}
+)
+```
+
+The prompt generates a structured request covering:
+
+- Recommended learning topic.
+- Prerequisites.
+- Key concepts.
+- Practical exercise.
+- Common mistakes to avoid.
+
+The prompt can be used by an AI agent to generate a study recommendation.
+
+
 ## Third-Party MCP Server Review
 
 ### Selected Server

@@ -78,6 +78,24 @@ def get_topic_catalog() -> str:
 
     return json.dumps(catalog, indent=2, ensure_ascii=False)
 
+@mcp.prompt()
+def study_recommendation(topic_or_goal: str) -> str:
+    """Generate a structured study recommendation request."""
+
+    return f"""
+I want to study: {topic_or_goal}
+
+Please create a study recommendation that includes:
+
+1. Recommended learning topic.
+2. Prerequisites I should review first.
+3. Key concepts I should understand.
+4. A practical exercise to apply what I learn.
+5. Common mistakes to avoid.
+
+Use the available learning topics and their details
+to make the recommendation relevant and accurate.
+"""
 
 if __name__ == "__main__":
     mcp.run()
